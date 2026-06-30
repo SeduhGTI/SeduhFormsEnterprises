@@ -20,9 +20,18 @@ body {
   padding: 0 20px;
 }
 
+.form-banner {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
 .form-box {
   max-width: 720px;
-  margin: 60px auto;
+  margin: 28px auto 60px;
   background: #fff;
   border-radius: 10px;
   border-top: 4px solid #2b62f0;
@@ -372,7 +381,7 @@ textarea:disabled {
   }
 
   .form-box {
-    margin: 20px auto;
+    margin: 18px auto 20px;
     padding: 16px;
     min-height: auto;
   }

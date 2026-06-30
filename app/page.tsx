@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useState } from 'react'
 import Image from 'next/image'
+import bannerEmpreendedores from './Banner PR Empresa.webp'
 
 type FormDataType = {
   nome: string
@@ -255,6 +256,13 @@ export default function Page() {
 
   return (
     <div className="form-wrapper">
+      <Image
+        className="form-banner"
+        src={bannerEmpreendedores}
+        alt="Cadastro dos empreendedores periféricos"
+        priority
+      />
+
       <div className="form-box">
         {submitMessage ? (
           <div className={`form-alert ${submitType === 'erro' ? 'form-alert-error' : 'form-alert-success'}`}>
